@@ -4,7 +4,7 @@ Data science project (Integrative Project, Specialization in Data Science, UTFPR
 severe weather relates to unscheduled power outages in the Brazilian state of Paraná, using electricity
 interruption records from ANEEL and hourly observations from INMET weather stations.
 
-**Author:** Luiza Sabchuk · **Advisor:** [advisor name] · **Year:** 2026
+**Author:** Luiza Sabchuk · **Year:** 2026
 
 > The project studies **associations** between weather and outages. An interruption record alone does not
 > establish that a weather event caused it, and the results below should not be read as causal effects.
