@@ -1,0 +1,9 @@
+Measure,Class,RateRatio,CI_low,CI_high,p_value
+Records (N),explicit_weather,4.62,3.964,5.384,0.0
+Records (N),potential_weather,2.661,2.368,2.991,0.0
+Records (N),unclassified,1.936,1.793,2.089,0.0
+Records (N),other,1.315,1.26,1.372,0.0
+Affected units (UC),explicit_weather,7.025,5.586,8.835,0.0
+Affected units (UC),potential_weather,3.687,3.088,4.401,0.0
+Affected units (UC),unclassified,1.985,1.824,2.16,0.0
+Affected units (UC),other,1.649,1.536,1.77,0.0

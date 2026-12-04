@@ -1,0 +1,9 @@
+# Tested with Python 3.10, pandas 2.3.3, numpy 2.2.6, scipy 1.15.3, statsmodels 0.15.0
+pandas>=2.2
+numpy>=1.26
+pyarrow>=14
+scipy>=1.11
+statsmodels>=0.14
+matplotlib>=3.7
+jupyter
+ipykernel

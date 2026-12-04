@@ -1,0 +1,5 @@
+Class,Records on severe days,Estimated excess,"Excess, low","Excess, high",% of class total
+explicit_weather,185926,145681,139021,151395,28.5
+potential_weather,81423,50829,47036,54203,14.3
+unclassified,130792,63217,57864,68177,8.7
+other,205375,49137,42354,55638,3.0

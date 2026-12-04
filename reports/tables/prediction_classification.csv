@@ -1,0 +1,4 @@
+Model,ROC-AUC,Average precision
+Climatology (month mean),0.6979967219085776,0.2107462061401915
+"Gradient boosting, calendar only",0.6651247495902385,0.18732732961179516
+"Gradient boosting, calendar + weather",0.9463303587688946,0.7490479355581334

@@ -1,0 +1,70 @@
+DscFatoGeradorInterrupcao_Norm,Records,WeatherClass,Rationale
+INTERNA NAO PROGRAMADA PROPRIAS DO SISTEMA NAO IDENTIFICADA,769600,unclassified,Cause not identified by the distributor.
+INTERNA NAO PROGRAMADA PROPRIAS DO SISTEMA DESLIGAMENTO PARA MANUTENCAO EMERGENCIAL,682653,other,Emergency maintenance shutdown; triggering event not reported (candidate for sensitivity analysis).
+INTERNA NAO PROGRAMADA MEIO AMBIENTE CORROSAO,495851,other,Material degradation (corrosion); not a weather event.
+INTERNA NAO PROGRAMADA MEIO AMBIENTE ARVORE OU VEGETACAO,382005,potential_weather,"Weather (wind, rain) may be involved, but the label does not establish it."
+INTERNA NAO PROGRAMADA MEIO AMBIENTE DESCARGA ATMOSFERICA,354987,explicit_weather,Label directly names a meteorological phenomenon (atmospheric discharge (lightning)).
+INTERNA NAO PROGRAMADA MEIO AMBIENTE VENTO,197491,explicit_weather,Label directly names a meteorological phenomenon (wind).
+INTERNA NAO PROGRAMADA MEIO AMBIENTE ANIMAIS,183558,other,Wildlife; not a weather event.
+INTERNA NAO PROGRAMADA PROPRIAS DO SISTEMA SOBRECARGA,157202,other,Electrical system condition; trigger not reported.
+INTERNA PROGRAMADA ALTERACAO PARA MELHORIA,154340,other,Scheduled interruption; cannot be weather-related.
+INTERNA PROGRAMADA MANUTENCAO CORRETIVA,127410,other,Scheduled interruption; cannot be weather-related.
+INTERNA NAO PROGRAMADA TERCEIROS ABALROAMENTO,64391,other,"Third-party cause (accident, vandalism, defect, etc.)."
+INTERNA NAO PROGRAMADA TERCEIROS OBJETO NA REDE,61876,other,"Third-party cause (accident, vandalism, defect, etc.)."
+INTERNA PROGRAMADA MANUTENCAO PREVENTIVA,31724,other,Scheduled interruption; cannot be weather-related.
+INTERNA NAO PROGRAMADA PROPRIAS DO SISTEMA SOBRETENSAO,28952,other,Electrical system condition; trigger not reported.
+INTERNA NAO PROGRAMADA PROPRIAS DO SISTEMA FALHA DE MATERIAL OU EQUIPAMENTO,25230,other,Equipment or material failure.
+INTERNA NAO PROGRAMADA TERCEIROS VANDALISMO,23615,other,"Third-party cause (accident, vandalism, defect, etc.)."
+INTERNA NAO PROGRAMADA TERCEIROS ACIDENTE,16973,other,"Third-party cause (accident, vandalism, defect, etc.)."
+INTERNA NAO PROGRAMADA TERCEIROS EMPRESAS DE SERVICOS PUBLICOS OU SUAS CONTRATADAS,7341,other,"Third-party cause (accident, vandalism, defect, etc.)."
+INTERNA NAO PROGRAMADA TERCEIROS DEFEITO CLIENTE AFETANDO OUTRO,6598,other,"Third-party cause (accident, vandalism, defect, etc.)."
+INTERNA NAO PROGRAMADA PROPRIAS SISTEMA NAO IDENTIFICADA,6326,unclassified,Cause not identified by the distributor.
+INTERNA NAO PROGRAMADA FALHA OPERACIONAL ERRO DE OPERACAO,4945,other,Operational failure by the utility.
+INTERNA NAO PROGRAMADA PROPRIAS SISTEMA FALHA DE MATERIAL OU EQUIPAMENTO,3978,other,Equipment or material failure.
+INTERNA NAO PROGRAMADA PROPRIAS DO SISTEMA DESLIGAMENTO POR SEGURANCA,3896,other,Safety shutdown.
+INTERNA NAO PROGRAMADA NAO CLASSIFICADA,2433,unclassified,Cause not classified by the distributor.
+INTERNA NAO PROGRAMADA MEIO AMBIENTE QUEIMA OU INCENCIO,1854,other,"Fire; its cause is not reported, so not classified as weather."
+INTERNA NAO PROGRAMADA ALIVIO DE CARGA,1315,other,Load shedding; operational decision.
+INTERNA NAO PROGRAMADA MEIO AMBIENTE EROSAO,1229,potential_weather,"Often rain-driven, but the label does not state the trigger."
+EXTERNA NAO PROGRAMADA,1169,unclassified,Generic external label with no cause information.
+INTERNA NAO PROGRAMADA MEIO AMBIENTE INUNDACAO,1139,explicit_weather,Label directly names a meteorological phenomenon (flooding).
+EXTERNA NAO PROGRAMADA NAO CLASSIFICADA,1077,unclassified,Cause not classified by the distributor.
+INTERNA NAO PROGRAMADA PROPRIAS SISTEMA ATUACAO DE SISTEMA ESPECIAL DE PROTECAO (SEP),901,other,Special protection scheme actuation; trigger not reported.
+INTERNA NAO PROGRAMADA PROPRIAS SISTEMA DESLIGAMENTO PARA MANUTENCAO EMERGENCIAL,684,other,Emergency maintenance shutdown; triggering event not reported (candidate for sensitivity analysis).
+INTERNA NAO PROGRAMADA FALHA OPERACIONAL SERVICO MAL EXECUTADO,335,other,Operational failure by the utility.
+EXTERNA NAO PROGRAMADA SUPRIMENTO COPEL,292,other,External supply interruption; cause not reported.
+***INTERNA NAO PROGRAMADA PROPRIAS DO SISTEMA,192,unclassified,Truncated or malformed label; no usable cause.
+INTERNA NAO PROGRAMADA PROPRIAS DO SISTEMA SUBTENSAO,145,other,Electrical system condition; trigger not reported.
+INTERNA NAO PROGRAMADA PROPRIAS SISTEMA SOBRECARGA,134,other,Electrical system condition; trigger not reported.
+***INTERNA NAO PROGRAMADA MEIO AMBIENTE,112,unclassified,Truncated or malformed label; no usable cause.
+INTERNA NAO PROGRAMADA TERCEIROS INTERFERENCIA DE TERCEIROS,107,other,"Third-party cause (accident, vandalism, defect, etc.)."
+INTERNA PROGRAMADA ALTERACAO PARA AMPLIACAO,80,other,Scheduled interruption; cannot be weather-related.
+INTERNA NAO PROGRAMADA TERCEIROS ROUBO,74,other,"Third-party cause (accident, vandalism, defect, etc.)."
+INTERNA NAO PROGRAMADA TERCEIROS LIGACAO CLANDESTINA,50,other,"Third-party cause (accident, vandalism, defect, etc.)."
+EXTERNA PROGRAMADA,47,other,Scheduled interruption; cannot be weather-related.
+***INTERNA NAO PROGRAMADA TERCEIRO,33,unclassified,Truncated or malformed label; no usable cause.
+NAO CLASSIFICADA DESLIGAMENTO SOLICITACAO DO CONSUMIDOR DESLIGADO A PEDIDO DO CONSUMIDOR MANUT,27,other,Disconnection at the customer's request.
+ANIMAIS,26,other,Wildlife; not a weather event.
+EXTERNA PROGRAMADA SUPRIMENTO COPEL,19,other,Scheduled interruption; cannot be weather-related.
+EXTERNA NAO PROGRAMADA PROPRIAS SISTEMA ATUACAO DE SISTEMA ESPECIAL DE PROTECAO (SEP),19,other,Special protection scheme actuation; trigger not reported.
+INTERNA NAO PROGRAMADA TERCEIROS DEFEITO CLIENTE AFETANDO OUTROS,18,other,"Third-party cause (accident, vandalism, defect, etc.)."
+EXTERNA PROGRAMADA EXTERNA PROGRAMADA,16,other,Scheduled interruption; cannot be weather-related.
+EXTERNA NAO PROGRAMADA NAO CLASSIFICADA EXTERNA NAO PROGRAMADA NAO CLASSIFICADA,14,unclassified,Cause not classified by the distributor.
+***INTERNA PROGRAMADA MANUTENCAO,13,other,Scheduled interruption; cannot be weather-related.
+INTERNA NAO PROGRAMADA MEIO AMBIENTE QUEIMA OU INCENDIO,12,other,"Fire; its cause is not reported, so not classified as weather."
+INTERNA NAO PROGRAMADA TERCEIROS EMPRESAS DE SERVICOS PUBLICOS OU SUAS CO,12,other,"Third-party cause (accident, vandalism, defect, etc.)."
+DESCARGA ATMOSFERICA,9,explicit_weather,Label directly names a meteorological phenomenon (atmospheric discharge (lightning)).
+INTERNA NAO PROGRAMADA TERCEIROS DEFEITO CLIENTE AFETANDO OS OUTROS,7,other,"Third-party cause (accident, vandalism, defect, etc.)."
+***INTERNA PROGRAMADA ALTERACAO,5,other,Scheduled interruption; cannot be weather-related.
+ARVORE OU VEGETACAO,4,potential_weather,"Weather (wind, rain) may be involved, but the label does not establish it."
+VENTO,3,explicit_weather,Label directly names a meteorological phenomenon (wind).
+INTERNA NAO PROGRAMADA TERCEIROS DEFEITO INTERNO NAO AFETANDO OUTRAS UNIDADES CONSUMIDORAS,3,other,"Third-party cause (accident, vandalism, defect, etc.)."
+***EXTERNA NAO PROGRAMADA,3,unclassified,Truncated or malformed label; no usable cause.
+INTERNA NAO PROGRAMADA NAO CLASSIFICADA INTERNA NAO PROGRAMADA NAO CLASSIFICADA,3,unclassified,Cause not classified by the distributor.
+ACIDENTE,2,other,Accident; not a weather event.
+INTERNA NAO PROGRAMADA TERCEIROS EMPRESAS DE SERVICOS PUBLICOS E SUAS CONTRATADAS,2,other,"Third-party cause (accident, vandalism, defect, etc.)."
+NAO CLASSIFICADA,1,unclassified,Cause not classified by the distributor.
+INTERNA NAO PROGRAMADA FALHA OPERACIONAL ACIDENTE,1,other,Operational failure by the utility.
+EXTERNA NAO PROGRAMADA EXTERNA NAO PROGRAMADA,1,unclassified,Generic external label with no cause information.
+INTERNA NAO PROGRAMADA MEIO AMBIENTE POLUICAO,1,other,Pollution or contamination; not a weather event.
+***INTERNA NAO PROGRAMADA FALHA OPERACIONAL,1,unclassified,Truncated or malformed label; no usable cause.
